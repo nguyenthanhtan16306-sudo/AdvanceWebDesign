@@ -1,23 +1,20 @@
-let S = 0;
-let SC = 0;
-let SL = 0;
+let tong = 0;
+let tongLe = 0;
+let tongChan = 0;
 
-for (let i = 1; i <= 5; i++) {
-    S += i;
+for (let i = 0; i <= 5; i++) {
+    tong += i;
 }
 
-let i = 1;
+let i = 0;
 while (i <= 5) {
-    if (i % 2 == 0) {
-        SC += i;
-    } 
-    else {
-        SL += i;
+    if (i % 2 === 0) {
+        tongChan += i;
+    } else {
+        tongLe += i;
     }
 
     i++;
 }
 
-console.log("Tổng=", S);
-console.log("Tổng chẵn=", SC);
-console.log("Tổng lẻ=", SL);
+console.log(tong, tongLe, tongChan);
